@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 392" width="960" height="392" role="img" aria-labelledby="t d" font-family="'Helvetica Neue',Arial,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif">
+<title id="t">한 문제를 푸는 순서</title><desc id="d">모델이 도구를 쓰고 결과를 받기를 되풀이한다. 보고하면 코드가 확인하고, 부족하면 다시 풀게 한다. 예산이 거의 끝나면 보고를 요청한다.</desc>
+<defs><marker id="a" viewBox="0 0 10 8" refX="9.5" refY="4" markerWidth="8" markerHeight="6.4" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0 10 4 0 8z" fill="#1a1a1a"/></marker></defs>
+<rect width="960" height="392" fill="#fff"/>
+<rect x="24" y="90" width="92" height="40" rx="20" fill="#fff" stroke="#1a1a1a" stroke-width="1.1" />
+<text x="70" y="115" font-size="14" font-weight="700" fill="#1a1a1a" text-anchor="middle">이슈</text>
+<rect x="196" y="70" width="190" height="80" rx="0" fill="#fff" stroke="#1a1a1a" stroke-width="1.1" />
+<text x="291" y="106" font-size="15" font-weight="700" fill="#1a1a1a" text-anchor="middle">모델</text>
+<text x="291" y="128" font-size="12.5" font-weight="400" fill="#555" text-anchor="middle">다음 할 일을 정한다</text>
+<rect x="530" y="56" width="204" height="108" rx="0" fill="#fff" stroke="#1a1a1a" stroke-width="1.1" />
+<text x="632" y="79" font-size="15" font-weight="700" fill="#1a1a1a" text-anchor="middle">보고 확인</text>
+<rect x="544" y="91" width="176" height="27" rx="0" fill="#dce6f2" stroke="#44648c" stroke-width="1.1" /><text x="632.0" y="109.5" font-size="13" font-weight="400" fill="#1a1a1a" text-anchor="middle">① 종료 보고 보장</text>
+<rect x="544" y="124" width="176" height="27" rx="0" fill="#dce6f2" stroke="#44648c" stroke-width="1.1" /><text x="632.0" y="142.5" font-size="13" font-weight="400" fill="#1a1a1a" text-anchor="middle">② 공용 함수 되돌리기</text>
+<rect x="826" y="90" width="110" height="40" rx="20" fill="#fff" stroke="#1a1a1a" stroke-width="1.1" />
+<text x="881" y="115" font-size="14" font-weight="700" fill="#1a1a1a" text-anchor="middle">해결 / 미완료</text>
+<rect x="196" y="240" width="190" height="108" rx="0" fill="#fff" stroke="#1a1a1a" stroke-width="1.1" />
+<text x="291" y="263" font-size="15" font-weight="700" fill="#1a1a1a" text-anchor="middle">도구 실행</text>
+<rect x="210" y="275" width="162" height="27" rx="0" fill="#dce6f2" stroke="#44648c" stroke-width="1.1" /><text x="291.0" y="293.5" font-size="13" font-weight="400" fill="#1a1a1a" text-anchor="middle">③ 실행 값 알림</text>
+<rect x="210" y="308" width="162" height="27" rx="0" fill="#dce6f2" stroke="#44648c" stroke-width="1.1" /><text x="291.0" y="326.5" font-size="13" font-weight="400" fill="#1a1a1a" text-anchor="middle">④ 편집 실패 안내</text>
+<rect x="530" y="257" width="204" height="74" rx="0" fill="#fff" stroke="#1a1a1a" stroke-width="1.1" />
+<text x="632" y="280" font-size="15" font-weight="700" fill="#1a1a1a" text-anchor="middle">보고 요청</text>
+<rect x="544" y="292" width="176" height="27" rx="0" fill="#dce6f2" stroke="#44648c" stroke-width="1.1" /><text x="632.0" y="310.5" font-size="13" font-weight="400" fill="#1a1a1a" text-anchor="middle">① 종료 보고 보장</text>
+<path d="M117 110H195" fill="none" stroke="#1a1a1a" stroke-width="1.1" marker-end="url(#a)"/>
+<path d="M387 110H529" fill="none" stroke="#1a1a1a" stroke-width="1.1" marker-end="url(#a)"/>
+<text x="458" y="101" font-size="12.5" font-weight="400" fill="#555" text-anchor="middle">보고</text>
+<path d="M735 110H825" fill="none" stroke="#1a1a1a" stroke-width="1.1" marker-end="url(#a)"/>
+<text x="780" y="101" font-size="12.5" font-weight="400" fill="#555" text-anchor="middle">확인 끝</text>
+<path d="M256 151V239" fill="none" stroke="#1a1a1a" stroke-width="1.1" marker-end="url(#a)"/>
+<text x="248" y="199" font-size="12.5" font-weight="400" fill="#555" text-anchor="end">도구 호출</text>
+<path d="M326 239V151" fill="none" stroke="#1a1a1a" stroke-width="1.1" marker-end="url(#a)"/>
+<text x="334" y="199" font-size="12.5" font-weight="400" fill="#555" text-anchor="start">결과, 알림</text>
+<path d="M387 294H529" fill="none" stroke="#1a1a1a" stroke-width="1.1" marker-end="url(#a)"/>
+<text x="458" y="285" font-size="12.5" font-weight="400" fill="#555" text-anchor="middle">예산이 거의 끝남</text>
+<path d="M632 256V165" fill="none" stroke="#1a1a1a" stroke-width="1.1" marker-end="url(#a)"/>
+<path d="M632 55V28H291V69" fill="none" stroke="#1a1a1a" stroke-width="1.1" marker-end="url(#a)"/>
+<text x="461" y="20" font-size="12.5" font-weight="400" fill="#555" text-anchor="middle">부족하면 다시 풀기</text>
+<rect x="24" y="366" width="16" height="11" rx="0" fill="#dce6f2" stroke="#44648c" stroke-width="1.1" /><text x="47" y="376" font-size="12" font-weight="400" fill="#555" text-anchor="start">이 프로젝트에서 더한 장치</text>
+</svg>

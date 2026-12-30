@@ -1,0 +1,33 @@
+# 환경 변수 (API 키, 서버 주소)
+.env
+.env.*
+
+# 수업에서 제공된 실행 환경과 문서 (이 저장소에 넣지 않음)
+/sandbox/
+/compose.yaml
+AGENT_SPEC.md
+TOOLS_SPEC.md
+ASSIGNMENT_*.md
+tools_template.py
+
+# 수업에서 받은 문제 (이 저장소에 넣지 않음)
+/problems/csv_quote/
+/problems/josa/
+/problems/order_total/
+/problems/pricing/
+/problems/rental/
+
+# 실행 기록
+results/
+trace.jsonl
+steps.jsonl
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# macOS
+.DS_Store

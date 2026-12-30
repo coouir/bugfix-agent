@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 416" width="960" height="416" role="img" aria-labelledby="t d" font-family="'Helvetica Neue',Arial,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif">
+<title id="t">전체 구조</title><desc id="d">에이전트 루프와 도구 4개가 수업에서 제공한 실행기를 거쳐 언어 모델과 작업 공간에 연결된다. 장치 1 report, 2 guard, 3 observe는 루프에, 4 hint2는 apply_edit에 붙어 있다.</desc>
+<defs><marker id="a" viewBox="0 0 10 8" refX="9.5" refY="4" markerWidth="8" markerHeight="6.4" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0 10 4 0 8z" fill="#1a1a1a"/></marker></defs>
+<rect width="960" height="416" fill="#fff"/>
+<text x="24" y="30" font-size="13" font-weight="700" fill="#1a1a1a" text-anchor="start">에이전트 (이 저장소)</text>
+<rect x="24" y="42" width="540" height="330" rx="0" fill="none" stroke="#888" stroke-width="1" />
+<text x="660" y="30" font-size="13" font-weight="700" fill="#1a1a1a" text-anchor="start">실행 환경 (수업 제공, 저장소에 없음)</text>
+<rect x="660" y="42" width="276" height="330" rx="0" fill="none" stroke="#888" stroke-width="1" stroke-dasharray="4 3"/>
+<rect x="44" y="62" width="500" height="132" rx="0" fill="#fff" stroke="#1a1a1a" stroke-width="1.1" />
+<text x="294" y="87" font-size="15" font-weight="700" fill="#1a1a1a" text-anchor="middle">에이전트 루프</text>
+<text x="294" y="105" font-size="12" font-weight="400" fill="#555" text-anchor="middle" font-family="Menlo,Consolas,'DejaVu Sans Mono',monospace">my_agent.py</text>
+<rect x="58" y="120" width="148" height="58" rx="0" fill="#dce6f2" stroke="#44648c" stroke-width="1.1" /><text x="132.0" y="145.0" font-size="13.5" font-weight="400" fill="#1a1a1a" text-anchor="middle">① 종료 보고 보장</text><text x="132.0" y="164.0" font-size="11.5" font-weight="400" fill="#555" text-anchor="middle" font-family="Menlo,Consolas,'DejaVu Sans Mono',monospace">report</text>
+<rect x="220" y="120" width="148" height="58" rx="0" fill="#dce6f2" stroke="#44648c" stroke-width="1.1" /><text x="294.0" y="145.0" font-size="13.5" font-weight="400" fill="#1a1a1a" text-anchor="middle">② 공용 함수 되돌리기</text><text x="294.0" y="164.0" font-size="11.5" font-weight="400" fill="#555" text-anchor="middle" font-family="Menlo,Consolas,'DejaVu Sans Mono',monospace">guard</text>
+<rect x="382" y="120" width="148" height="58" rx="0" fill="#dce6f2" stroke="#44648c" stroke-width="1.1" /><text x="456.0" y="145.0" font-size="13.5" font-weight="400" fill="#1a1a1a" text-anchor="middle">③ 실행 값 알림</text><text x="456.0" y="164.0" font-size="11.5" font-weight="400" fill="#555" text-anchor="middle" font-family="Menlo,Consolas,'DejaVu Sans Mono',monospace">observe</text>
+<rect x="44" y="244" width="500" height="112" rx="0" fill="#fff" stroke="#1a1a1a" stroke-width="1.1" />
+<text x="294" y="268" font-size="15" font-weight="700" fill="#1a1a1a" text-anchor="middle">도구</text>
+<text x="294" y="285" font-size="12" font-weight="400" fill="#555" text-anchor="middle" font-family="Menlo,Consolas,'DejaVu Sans Mono',monospace">tools.py</text>
+<rect x="58" y="298" width="118" height="44" rx="0" fill="#fff" stroke="#1a1a1a" stroke-width="1.1" />
+<text x="117" y="324" font-size="12" font-weight="400" fill="#1a1a1a" text-anchor="middle" font-family="Menlo,Consolas,'DejaVu Sans Mono',monospace">list_files</text>
+<rect x="176" y="298" width="118" height="44" rx="0" fill="#fff" stroke="#1a1a1a" stroke-width="1.1" />
+<text x="235" y="324" font-size="12" font-weight="400" fill="#1a1a1a" text-anchor="middle" font-family="Menlo,Consolas,'DejaVu Sans Mono',monospace">read_file</text>
+<rect x="294" y="298" width="118" height="44" rx="0" fill="#fff" stroke="#1a1a1a" stroke-width="1.1" />
+<text x="353" y="324" font-size="12" font-weight="400" fill="#1a1a1a" text-anchor="middle" font-family="Menlo,Consolas,'DejaVu Sans Mono',monospace">run_tests</text>
+<rect x="412" y="298" width="118" height="44" rx="0" fill="#fff" stroke="#1a1a1a" stroke-width="1.1" />
+<text x="471" y="314" font-size="12" font-weight="400" fill="#1a1a1a" text-anchor="middle" font-family="Menlo,Consolas,'DejaVu Sans Mono',monospace">apply_edit</text>
+<rect x="418" y="321" width="106" height="17" rx="0" fill="#dce6f2" stroke="#44648c" stroke-width="1.1" />
+<text x="471" y="334" font-size="11.5" font-weight="400" fill="#1a1a1a" text-anchor="middle">④ 편집 실패 안내</text>
+<path d="M294 195V243" fill="none" stroke="#1a1a1a" stroke-width="1.1" marker-end="url(#a)" marker-start="url(#a)"/>
+<text x="304" y="223" font-size="12.5" font-weight="400" fill="#555" text-anchor="start">호출 / 결과</text>
+<rect x="676" y="62" width="96" height="294" rx="0" fill="#fff" stroke="#1a1a1a" stroke-width="1.1" />
+<text x="724" y="192" font-size="15" font-weight="700" fill="#1a1a1a" text-anchor="middle">실행기</text>
+<text x="724" y="215" font-size="12.5" font-weight="400" fill="#555" text-anchor="middle">예산 관리</text>
+<text x="724" y="234" font-size="12.5" font-weight="400" fill="#555" text-anchor="middle">실행 기록</text>
+<text x="724" y="253" font-size="12.5" font-weight="400" fill="#555" text-anchor="middle">결과 확인</text>
+<rect x="818" y="96" width="102" height="64" rx="0" fill="#fff" stroke="#1a1a1a" stroke-width="1.1" />
+<text x="869" y="124" font-size="14" font-weight="700" fill="#1a1a1a" text-anchor="middle">언어 모델</text>
+<text x="869" y="144" font-size="12" font-weight="400" fill="#555" text-anchor="middle">Qwen3.5-9B</text>
+<rect x="818" y="268" width="102" height="64" rx="0" fill="#fff" stroke="#1a1a1a" stroke-width="1.1" />
+<text x="869" y="296" font-size="14" font-weight="700" fill="#1a1a1a" text-anchor="middle">작업 공간</text>
+<text x="869" y="316" font-size="12" font-weight="400" fill="#555" text-anchor="middle">코드와 테스트</text>
+<path d="M545 128H675" fill="none" stroke="#1a1a1a" stroke-width="1.1" marker-end="url(#a)" marker-start="url(#a)"/>
+<text x="612" y="119" font-size="12.5" font-weight="400" fill="#555" text-anchor="middle">요청 / 답</text>
+<path d="M545 300H675" fill="none" stroke="#1a1a1a" stroke-width="1.1" marker-end="url(#a)" marker-start="url(#a)"/>
+<text x="612" y="291" font-size="12.5" font-weight="400" fill="#555" text-anchor="middle">읽기·편집·실행</text>
+<path d="M773 128H817" fill="none" stroke="#1a1a1a" stroke-width="1.1" marker-end="url(#a)" marker-start="url(#a)"/>
+<path d="M773 300H817" fill="none" stroke="#1a1a1a" stroke-width="1.1" marker-end="url(#a)" marker-start="url(#a)"/>
+<rect x="24" y="390" width="16" height="11" rx="0" fill="#dce6f2" stroke="#44648c" stroke-width="1.1" /><text x="47" y="400" font-size="12" font-weight="400" fill="#555" text-anchor="start">이 프로젝트에서 더한 장치</text>
+</svg>
